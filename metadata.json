@@ -1,0 +1,6 @@
+{
+  "name": "PAUSE AI",
+  "description": "Stop. Check. Stay Safe. Plain-English scam prevention, psychological manipulation detection, suspicious link inspection, and before-you-pay protection.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
